@@ -4,6 +4,10 @@ Welcome to the English-language documentation for **kOA-Digital-Ecosystem-GitHub
 
 The application provides **offline, read-only observation** of a reference inventory of 49 kOA repositories, targeted evidence review, engineering and security profiles, a manual architecture/security checklist, and a public-safe aggregate dashboard.
 
+## Public dashboard (GitHub Pages)
+
+**[Open the kOA Graph home dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)** to explore the published application directory, ecosystem graph and dated public documentation. The public site does not expose private local evidence or certify security or production readiness.
+
 ## Choose a workflow
 
 | Goal | Guide |

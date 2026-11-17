@@ -2,6 +2,8 @@
 
 The browser dashboard lives in `docs/index.html`; it uses the supplied kOA logo and brand color **`#1e6864`**. The dashboard displays **aggregate published snapshots**, not live information from your computer.
 
+**[Public dashboard — kOA Graph home](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)** is the official GitHub Pages entry point. It presents the published, public-safe application directory and graph; private local assessments and campaign evidence remain on the user’s computer.
+
 ## Two separate data views
 
 - **Local Audit** (`LOCAL_OBSERVE`): reference inventory coverage, inspection limits, heuristic findings, local engineering surface and configured-control indicators.

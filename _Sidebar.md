@@ -1,6 +1,7 @@
 **kOA Audit — Wiki**
 
 - [Home](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Home)
+- [Public dashboard (GitHub Pages)](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)
 - [Quick Start](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Quick-Start)
 - [Offline Auditing](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Offline-Auditing)
 - [Triage and Evidence](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Triage-and-Evidence)
