@@ -1,5 +1,7 @@
 # Architecture and Trust Boundaries
 
+> **Current snapshot (0.22.0):** See [[Ecosystem-Diagnostic-Bridge]] for passive private campaign imports and [[Evidence-and-Publishing-0.22]] for current evidence and dated public publishing. Older examples below retain their original scope.
+
 ## Layers
 
 ```text

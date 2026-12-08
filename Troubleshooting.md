@@ -1,5 +1,9 @@
 # Troubleshooting
 
+## Reproducing evidence-dependent tests
+
+A V10 isolated snapshot run on 2026-12-08 produced **206 passing tests, 26 failures and 27 passing subtests**. Failures involve the missing private historical review bundle and the local registry endpoint returning HTTP 500. The snapshot alone does not reproduce the owner’s private-evidence environment. Restore authorized evidence and the required local registry using the owner’s procedures; never create fake evidence to obtain a green board. Re-run the suite before claiming full qualification. No remote GitHub status or production certification follows from this test run.
+
 ## The launcher does not open when double-clicked
 
 - Extract the **whole ZIP** before launching; do not copy only a `.pyw` into an unrelated folder.

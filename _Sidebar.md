@@ -14,3 +14,19 @@
 - [Troubleshooting](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Troubleshooting)
 - [FAQ](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Frequently-Asked-Questions)
 - [Wiki Publishing](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Wiki-Publishing)
+
+### Current snapshot — December 7, 2026
+
+- [Ecosystem diagnostic bridge](Ecosystem-Diagnostic-Bridge)
+- [Evidence and publishing 0.22](Evidence-and-Publishing-0.22)
+- [Certification and Continuous Improvement](Certification-and-Continuous-Improvement)
+- [Dated Compliance Snapshots](Dated-Compliance-Snapshots)
+- [Evidence Discovery and Dated Progress](Evidence-Discovery-and-Dated-Progress)
+- [Historical Evidence Review](Historical-Evidence-Review)
+- [Kristal Local Repository Source](Kristal-Local-Repository-Source)
+
+**December 2026 updates**
+
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+- [Page index](Page-Index)

@@ -1,12 +1,22 @@
 # kOA Digital Ecosystem — Audit Wiki
 
-Welcome to the English-language documentation for **kOA-Digital-Ecosystem-GitHub-Audit** (v0.7.1).
+> **Multilingual design:** the target architecture and implementation backlog are distinct from release evidence.
+
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+Welcome to the English-language documentation for **kOA-Digital-Ecosystem-GitHub-Audit** (v0.22.0 — source snapshot, December 7, 2026).
 
 The application provides **offline, read-only observation** of a reference inventory of 49 kOA repositories, targeted evidence review, engineering and security profiles, a manual architecture/security checklist, and a public-safe aggregate dashboard.
 
 ## Public dashboard (GitHub Pages)
 
 **[Open the kOA Graph home dashboard](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)** to explore the published application directory, ecosystem graph and dated public documentation. The public site does not expose private local evidence or certify security or production readiness.
+
+## Current implementation
+
+- [[Ecosystem-Diagnostic-Bridge]] — private, passive import of completed ecosystem campaigns.
+- [[Evidence-and-Publishing-0.22]] — source-backed evidence labels, functional sheets and dated FR/EN publishing.
+- Inventory remains 49 reference repositories; 47 functional sheets and diagnostic campaign scope are distinct.
 
 ## Choose a workflow
 

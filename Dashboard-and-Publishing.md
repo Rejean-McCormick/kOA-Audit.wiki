@@ -1,5 +1,7 @@
 # Dashboard and Publishing
 
+> **Current snapshot (0.22.0):** See [[Ecosystem-Diagnostic-Bridge]] for passive private campaign imports and [[Evidence-and-Publishing-0.22]] for current evidence and dated public publishing. Older examples below retain their original scope.
+
 The browser dashboard lives in `docs/index.html`; it uses the supplied kOA logo and brand color **`#1e6864`**. The dashboard displays **aggregate published snapshots**, not live information from your computer.
 
 **[Public dashboard — kOA Graph home](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)** is the official GitHub Pages entry point. It presents the published, public-safe application directory and graph; private local assessments and campaign evidence remain on the user’s computer.
