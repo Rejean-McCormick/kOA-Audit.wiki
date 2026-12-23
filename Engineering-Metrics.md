@@ -1,5 +1,9 @@
 # Engineering Metrics: What They Mean
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The source-side wiki mirror Home still describes v0.7.1 while the independent wiki and package/README describe v0.22.0. Keep the mirror historical and do not republish it as the newer wiki. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 The dashboard shows useful **descriptive** metrics, not a synthetic maturity or security grade.
 
 ## Size and structure

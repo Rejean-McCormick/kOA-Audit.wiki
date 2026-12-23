@@ -1,5 +1,11 @@
 # kOA Digital Ecosystem — Audit Wiki
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The current captured implementation includes December engineering evidence and preserves the distinct scopes of the 49-reference inventory, 47 functional sheets and dated campaigns.
+>
+> **Version/scope: ** 0.22.0 (evidence-based offline audit). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **Multilingual design:** the target architecture and implementation backlog are distinct from release evidence.
 
 - [Architecture multilingue cible](Architecture-multilingue-cible)

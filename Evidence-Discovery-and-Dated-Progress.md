@@ -1,5 +1,9 @@
 # Evidence Discovery and Dated Progress
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The source snapshot contains dated engineering profiles under docs/engineering/c0-2026-12-18/. These observations are not a new normative inventory, automatically passed controls or blanket qualification. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 **v0.12.0** adds bounded, read-only discovery of **existing** JUnit, coverage and SARIF reports inside selected local Git clones. A matching GitHub `origin` is required. Only recognized report names in a small set of fixed directories are considered; there is no recursive source scan or test execution.
 
 In the Windows app, open **Campagnes datées**, select a clone or an existing local audit report, and use **Trouver rapports de ce clone** or **Trouver rapports des clones de l'audit**. The UI shows report names and asks before copying their original bytes into the next private snapshot. Files may contain sensitive content; review them before sharing any ZIP. A document changed after discovery must be reviewed again before capture.
