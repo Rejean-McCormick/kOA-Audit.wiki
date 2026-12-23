@@ -4,7 +4,7 @@
 
 The browser dashboard lives in `docs/index.html`; it uses the supplied kOA logo and brand color **`#1e6864`**. The dashboard displays **aggregate published snapshots**, not live information from your computer.
 
-**[Public dashboard — kOA Graph home](https://rejean-mccormick.github.io/kOA-Digital-Ecosystem-GitHub-Audit/)** is the official GitHub Pages entry point. It presents the published, public-safe application directory and graph; private local assessments and campaign evidence remain on the user’s computer.
+**[Public dashboard — kOA Graph home](https://rejean-mccormick.github.io/kOA-Graph/index.html#validations)** is the official GitHub Pages entry point. It presents the published, public-safe application directory and graph; private local assessments and campaign evidence remain on the user’s computer.
 
 ## Two separate data views
 
@@ -17,7 +17,7 @@ These views are **not blended**. Data with no access or with API errors remains 
 
 In the launcher, open **Tableau de bord**, then **Aperçu dans le navigateur**. It starts a local HTTP server bound to `127.0.0.1`, opens the browser, and works only while the application remains open. This server does not publish information online.
 
-If the browser shows `ERR_EMPTY_RESPONSE`, ensure you are using the launcher from v0.6.1 or newer. See [Troubleshooting](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Troubleshooting).
+If the browser shows `ERR_EMPTY_RESPONSE`, ensure you are using the launcher from v0.6.1 or newer. See [Troubleshooting](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Troubleshooting).
 
 ## Update from existing reports (no rescan)
 
@@ -45,4 +45,4 @@ The browser requests the published aggregate file roughly every **three minutes*
 
 GitHub Pages generally serves a **public site**. The detailed engineering profiles, checklist assessments, and audit reports stay **local** in this version; only carefully limited summary counts are published. Always review `docs/data/dashboard.json` before first publication.
 
-The [GitHub Wiki](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/wiki/Home) is a **separate** documentation service and is not populated automatically by the Pages workflow.
+The [GitHub Wiki](https://github.com/Rejean-McCormick/kOA-Audit/wiki/Home) is a **separate** documentation service and is not populated automatically by the Pages workflow.
